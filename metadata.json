@@ -1,0 +1,6 @@
+{
+  "name": "Modern City Hotel",
+  "description": "Modern City Hotel in Tamale, Northern Region, Ghana — contemporary African hospitality, accommodation, dining at The Savannah Restaurant, and conference venues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
